@@ -1,0 +1,16 @@
+{
+  "timestamp_utc": "2026-12-12T09:02:33.265007+00:00",
+  "base_dir": "C:\\Users\\farha\\OneDrive\\Documents\\1 Teknik Elektro Stuff\\S1 Arsitektur Software\\Dengue Agent Project\\Dengeu_Agent_MainProjectFile",
+  "python_version": "3.14.6",
+  "os": "Windows 11",
+  "machine": "AMD64",
+  "processor": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+  "cpu_count": 22,
+  "library_versions": {
+    "pandas": "3.0.3",
+    "numpy": "2.4.6",
+    "chromadb": "1.5.9",
+    "google-genai": "2.34.0"
+  },
+  "api_key_status": "LOADED (source=Gemini API.txt, length=39)"
+}

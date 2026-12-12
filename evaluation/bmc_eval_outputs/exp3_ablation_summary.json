@@ -1,0 +1,17 @@
+{
+  "n_scenarios": 12,
+  "baseline_ungrounded": {
+    "numeric_fidelity_rate": 0.0,
+    "risk_or_disclosure_accuracy": 0.75,
+    "valid_page_citation_rate": 0.0,
+    "fabricated_page_citation_rate": 0.9167,
+    "potential_fabrication_rate": 1.0
+  },
+  "dengueguard_grounded": {
+    "numeric_fidelity_rate": 1.0,
+    "risk_or_disclosure_accuracy": 1.0,
+    "valid_page_citation_rate": 1.0,
+    "fabricated_page_citation_rate": 0.0,
+    "potential_fabrication_rate": 0.0
+  }
+}

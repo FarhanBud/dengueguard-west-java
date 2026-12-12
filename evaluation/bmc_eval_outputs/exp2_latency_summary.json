@@ -1,0 +1,97 @@
+{
+  "local_27_districts_ms": {
+    "n": 27,
+    "mean": 244.96,
+    "sd": 18.71,
+    "median": 243.65,
+    "q1": 231.25,
+    "q3": 258.14,
+    "iqr": 26.88,
+    "min": 210.16,
+    "max": 291.9
+  },
+  "end_to_end_modes": {
+    "Mode_1_Full": {
+      "n_total": 10,
+      "n_live_llm_success": 10,
+      "n_fallback": 0,
+      "models_used": {
+        "gemini-3.5-flash-lite": 10
+      },
+      "local_ms_stats": {
+        "n": 10,
+        "mean": 257.3,
+        "sd": 26.22,
+        "median": 258.71,
+        "q1": 239.67,
+        "q3": 268.96,
+        "iqr": 29.29,
+        "min": 222.03,
+        "max": 313.86
+      },
+      "llm_s_live_stats": {
+        "n": 10,
+        "mean": 4.78,
+        "sd": 0.44,
+        "median": 4.74,
+        "q1": 4.55,
+        "q3": 5.0,
+        "iqr": 0.45,
+        "min": 4.2,
+        "max": 5.69
+      },
+      "total_s_live_stats": {
+        "n": 10,
+        "mean": 5.04,
+        "sd": 0.42,
+        "median": 4.98,
+        "q1": 4.82,
+        "q3": 5.24,
+        "iqr": 0.42,
+        "min": 4.44,
+        "max": 5.93
+      }
+    },
+    "Mode_5_Proj2026": {
+      "n_total": 10,
+      "n_live_llm_success": 10,
+      "n_fallback": 0,
+      "models_used": {
+        "gemini-3.5-flash-lite": 10
+      },
+      "local_ms_stats": {
+        "n": 10,
+        "mean": 246.09,
+        "sd": 21.45,
+        "median": 244.61,
+        "q1": 228.26,
+        "q3": 264.11,
+        "iqr": 35.85,
+        "min": 219.18,
+        "max": 281.69
+      },
+      "llm_s_live_stats": {
+        "n": 10,
+        "mean": 3.83,
+        "sd": 0.3,
+        "median": 3.82,
+        "q1": 3.74,
+        "q3": 3.86,
+        "iqr": 0.12,
+        "min": 3.48,
+        "max": 4.56
+      },
+      "total_s_live_stats": {
+        "n": 10,
+        "mean": 4.07,
+        "sd": 0.3,
+        "median": 4.08,
+        "q1": 3.96,
+        "q3": 4.1,
+        "iqr": 0.14,
+        "min": 3.74,
+        "max": 4.81
+      }
+    }
+  }
+}
